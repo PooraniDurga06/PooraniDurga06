@@ -2,7 +2,7 @@
 
 I’m a Computer Science and Engineering student interested in machine learning, natural language processing, and full-stack development. I build small applications that turn a model or dataset into something people can try.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/poorani-durga-295b31411)
+[Connect on LinkedIn](https://www.linkedin.com/in/poorani-durga-295b31411) | [Email](mailto:pooranidurga13@gmail.com)
 
 ## Featured projects
 
